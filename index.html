@@ -1,0 +1,173 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mga Reaksyong Kimikal ng Pagkawala ng Pagmamahal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"></link>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <div class="container mx-auto px-4 py-8 max-w-6xl">
+        <!-- Header -->
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-4 drop-shadow-lg">💔 Mga Reaksyong Kimikal ng Pagkawala ng Pagmamahal 💔</h1>
+            <p class="text-xl text-purple-200 mb-6">Pagtuloy Pagkatapos ng Pagiging Ghosted</p>
+            <div class="w-24 h-1 bg-white mx-auto rounded-full"></div>
+        </header>
+        <!-- Main Content -->
+        <main class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+            <!-- Reaction Cards -->
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover transition-all duration-300 cursor-pointer" onclick="speakReaction(1)">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-3xl">1️⃣</span>
+                    <span class="text-2xl">🧪</span>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">Yugto ng Pagtanggi</h3>
+                <p class="text-gray-600">Unang pagkabigla at pagdududa - "Hindi ito maaari"</p>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover transition-all duration-300 cursor-pointer" onclick="speakReaction(2)">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-3xl">2️⃣</span>
+                    <span class="text-2xl">❄️</span>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">Yugto ng Paglamig</h3>
+                <p class="text-gray-600">Kawalan ng emosyon at paghiwalay mula sa realidad</p>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover transition-all duration-300 cursor-pointer" onclick="speakReaction(3)">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-3xl">3️⃣</span>
+                    <span class="text-2xl">🔥</span>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">Yugto ng Pagkalat</h3>
+                <p class="text-gray-600">Matinding galit at pagkabigo na sumusunog sa loob mo</p>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover transition-all duration-300 cursor-pointer" onclick="speakReaction(4)">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-3xl">4️⃣</span>
+                    <span class="text-2xl">💧</span>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">Proseso ng Paglalansag</h3>
+                <p class="text-gray-600">Luha ang naglalansag sa koneksyon, binubuhos ang mga alaala</p>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover transition-all duration-300 cursor-pointer" onclick="speakReaction(5)">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-3xl">5️⃣</span>
+                    <span class="text-2xl">🌱</span>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">Panahon ng Pagbubukid</h3>
+                <p class="text-gray-600">Bagong pananaw ay nagsisimulang lumago sa iyong isip</p>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover transition-all duration-300 cursor-pointer" onclick="speakReaction(6)">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-3xl">6️⃣</span>
+                    <span class="text-2xl">🧬</span>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">Rekombyensasyon ng DNA</h3>
+                <p class="text-gray-600">Ang iyong identidad ay muling tinutukoy nang walang kanila</p>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover transition-all duration-300 cursor-pointer" onclick="speakReaction(7)">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-3xl">7️⃣</span>
+                    <span class="text-2xl">⚗️</span>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">Epekto ng Katalista</h3>
+                <p class="text-gray-600">Mga positibong pagbabago ang nagpapabilis sa iyong proseso ng paggaling</p>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover transition-all duration-300 cursor-pointer" onclick="speakReaction(8)">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-3xl">8️⃣</span>
+                    <span class="text-2xl">🔄</span>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">Katayuan ng Balanse</h3>
+                <p class="text-gray-600">Paghanap ng balanse sa pagtuloy at pag-alala</p>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover transition-all duration-300 cursor-pointer" onclick="speakReaction(9)">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-3xl">9️⃣</span>
+                    <span class="text-2xl">✨</span>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">Yugto ng Pagkilas</h3>
+                <p class="text-gray-600">Ang panloob na liwanag ay nagsisimulang sumiklab mas malakas</p>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover transition-all duration-300 cursor-pointer" onclick="speakReaction(10)">
+                <div class="flex items-center justify-between mb-4">
+                    <span class="text-3xl">🔟</span>
+                    <span class="text-2xl">🌈</span>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-800 mb-2">Pagbubuo ng Rainbow</h3>
+                <p class="text-gray-600">Kumpletong pagbabago sa mas matatag na bersyon ng iyong sarili</p>
+            </div>
+        </main>
+        <!-- Summary Section -->
+        <section class="bg-white rounded-xl shadow-lg p-8 mb-8">
+            <div class="flex items-center justify-between mb-6 cursor-pointer" onclick="speakSummary()">
+                <h2 class="text-2xl font-bold text-gray-800 flex items-center">
+                    📜 Buod ng Iyong Proseso ng Paggaling
+                    <span class="ml-2 text-sm bg-purple-100 text-purple-800 px-3 py-1 rounded-full">Iklik para makinig</span>
+                </h2>
+                <i class="fas fa-volume-up text-purple-600 text-xl"></i>
+            </div>
+            <div class="space-y-4 text-gray-700 leading-relaxed">
+                <p><strong>Pagkawala ng pagmamahal pagkatapos ng pagiging ghosted</strong> ay parang isang kumplikadong reaksyong kimikal na nagbabago ng iyong estado ng emosyon.</p>
+                <p>Bawat yugto ay kinakatawan ang isang kinakailangang hakbang sa alkimiya ng paggaling - mula sa unang pagkabigla (paglamig) hanggang sa huling pagbabago (pagbuo ng rainbow).</p>
+                <p>Tandaan na ang paggaling ay hindi tuwid; minsan babalik ka bago magtuloy. Magtiis ka sa iyong sarili.</p>
+                <p>Ang pinaka mahalagang katalista sa reaksyong ito ay <strong>paggalang sa sarili at pangangalaga</strong>. Pangalagaan mo ang iyong sarili sa bawat yugto.</p>
+                <p>Hindi ka nag-iisa sa prosesong ito. Marami ang nagdaan dito at nakabalik bilang mas matatag, mas marunong, at mas matatag.</p>
+            </div>
+        </section>
+        <!-- Footer -->
+        <footer class="text-center text-purple-200 mt-12">
+            <p>💖 Ang paggaling ay tumatagal, pero ikaw ay sulit ang pagsisikap 💖</p>
+        </footer>
+    </div>
+    <script>
+        // Text-to-speech functionality
+        const synth = window.speechSynthesis;
+        
+        function speakReaction(number) {
+            const texts = [
+                "Yugto ng pagtanggi. Unang pagkabigla at pagdududa - 'Hindi ito maaari'.",
+                "Yugto ng paglamig. Kawalan ng emosyon at paghiwalay mula sa realidad.",
+                "Yugto ng pagkalat. Matinding galit at pagkabigo na sumusunog sa loob mo.",
+                "Proseso ng paglalansag. Luha ang naglalansag sa koneksyon, binubuhos ang mga alaala.",
+                "Panahon ng pagbubukid. Bagong pananaw ay nagsisimulang lumago sa iyong isip.",
+                "Rekombyensasyon ng DNA. Ang iyong identidad ay muling tinutukoy nang walang kanila.",
+                "Epekto ng katalista. Mga positibong pagbabago ang nagpapabilis sa iyong proseso ng paggaling.",
+                "Katayuan ng balanse. Paghanap ng balanse sa pagtuloy at pag-alala.",
+                "Yugto ng pagkilas. Ang panloob na liwanag ay nagsisimulang sumiklab mas malakas.",
+                "Pagbubuo ng rainbow. Kumpletong pagbabago sa mas matatag na bersyon ng iyong sarili."
+            ];
+            
+            const utterance = new SpeechSynthesisUtterance(texts[number-1]);
+            utterance.rate = 0.9;
+            utterance.pitch = 1;
+            synth.speak(utterance);
+        }
+        
+        function speakSummary() {
+            const summaryText = "Buod ng iyong proseso ng paggaling. Pagkawala ng pagmamahal pagkatapos ng pagiging ghosted ay parang isang kumplikadong reaksyong kimikal na nagbabago ng iyong estado ng emosyon. Bawat yugto ay kinakatawan ang isang kinakailangang hakbang sa alkimiya ng paggaling - mula sa unang pagkabigla (paglamig) hanggang sa huling pagbabago (pagbuo ng rainbow). Tandaan na ang paggaling ay hindi tuwid; minsan babalik ka bago magtuloy. Magtiis ka sa iyong sarili. Ang pinaka mahalagang katalista sa reaksyong ito ay paggalang sa sarili at pangangalaga. Pangalagaan mo ang iyong sarili sa bawat yugto. Hindi ka nag-iisa sa prosesong ito. Marami ang nagdaan dito at nakabalik bilang mas matatag, mas marunong, at mas matatag.";
+            
+            const utterance = new SpeechSynthesisUtterance(summaryText);
+            utterance.rate = 0.85;
+            utterance.pitch = 1;
+            synth.speak(utterance);
+        }
+        
+        // Add gradient background effect
+        document.body.style.background = "linear-gradient(135deg, #667eea 0%, #764ba2 100%)";
+    </script>
+</body>
+</html>
